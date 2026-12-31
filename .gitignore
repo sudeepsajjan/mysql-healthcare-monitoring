@@ -1,6 +1,11 @@
-# Ignore large raw dataset CSV and downloaded reference PDFs
-data/*.csv
+# Ignore paper source/draft files and downloaded reference PDFs
+*.tex
+Research_Paper_MySQL_Healthcare_Monitoring.md
+pes_logo.png
 *.pdf
+
+# Ignore large raw dataset CSV
+data/*.csv
 
 # Ignore LaTeX build artifacts
 *.aux
