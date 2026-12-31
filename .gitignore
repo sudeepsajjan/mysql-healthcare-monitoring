@@ -1,0 +1,14 @@
+# Ignore large raw dataset CSV and downloaded reference PDFs
+data/*.csv
+*.pdf
+
+# Ignore LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+
+# Ignore Python cache
+__pycache__/
+*.pyc
